@@ -66,4 +66,4 @@ Am I going in the right direction? Are they not, each time, reminders of my own 
 
 ## Code Source / Source Code
 
-[Voir le dépôt GitHub](https://github.com/pgrudi/AItakesmyphotos)
+[Voir le dépôt GitHub](https://github.com/pgrudi/AITakesMyPhoto/)
